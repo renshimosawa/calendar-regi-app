@@ -9,6 +9,7 @@ const Footer = () => {
           className="underline"
           href="https://github.com/renshimosawa"
           target="_blank"
+          rel="noopener noreferrer"
         >
           Ren Shimosawa
         </a>
